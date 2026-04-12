@@ -1,7 +1,7 @@
 [project]
 name = "error-logs-ai-pipeline"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI powered log error classifier with fastapi"
 readme = "README.md"
 requires-python = ">=3.14"
 dependencies = [
