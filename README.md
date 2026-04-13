@@ -31,11 +31,7 @@ An AI classification pipeline that predicts root causes categories on unseen dat
 4. [Observed Tradeoffs](#4-observed-tradeoffs)
 5. [Limitations](#5-limitations)
 6. [Productionisation Roadmap](#6-productionisation-roadmap)
-7. [Project Structure](#7-project-structure)
-8. [Quickstart](#8-quickstart)
-9. [API Reference](#9-api-reference)
-10. [Dataset Format](#10-dataset-format)
-
+7. [API Reference](#9-api-reference)
 
 ## 1. Model Approach & Reasoning
 
